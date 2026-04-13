@@ -1,7 +1,7 @@
 fastapi[all]
 openai
-pydantic==1.10.8
-pytest==6.2.5
+pydantic==1.10.13
+pytest==9.0.3
 tree-of-thoughts
 langchain
 codeinterpreterapi
